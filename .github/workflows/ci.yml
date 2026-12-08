@@ -1,4 +1,4 @@
-name: Quality check
+name: TXT Color CI
 
 on:
   pull_request:
@@ -8,6 +8,7 @@ permissions:
 
 jobs:
   test:
+    name: Extension checks
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
