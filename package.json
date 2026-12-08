@@ -15,7 +15,8 @@
     "url": "https://github.com/VoceCertificado/txtcolor/issues"
   },
   "scripts": {
-    "package": "npx --yes @vscode/vsce package"
+    "package": "npx --yes @vscode/vsce package",
+    "test": "node --test"
   },
   "galleryBanner": {
     "color": "#F08C35",
