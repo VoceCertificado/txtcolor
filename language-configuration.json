@@ -1,7 +1,6 @@
 {
   "comments": {
-    "lineComment": "#",
-    "blockComment": [";", ""]
+    "lineComment": "#"
   },
   "brackets": [
     ["[", "]"],
@@ -29,7 +28,7 @@
   ],
   "folding": {
     "markers": {
-      "start": "^\\s*(Section|SECTION|Region|REGION|Step|STEP)\\b.*$|^\\s*\\[[^\\]]+\\]\\s*$",
+      "start": "^\\s*([Ss][Ee][Cc][Tt][Ii][Oo][Nn]|[Rr][Ee][Gg][Ii][Oo][Nn]|[Ss][Tt][Ee][Pp])\\b.*$|^\\s*\\[[^\\]]+\\]\\s*$",
       "end": "^\\s*---\\s*$"
     }
   },

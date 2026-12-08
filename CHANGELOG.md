@@ -1,4 +1,10 @@
 # Changelog
+## 0.3.0 - 2026-12-08
+- Fixed Markdown heading highlighting so `##` through `######` are not treated as comments.
+- Fixed uppercase heading matching to exclude key/value lines containing `=` or `:`.
+- Removed the incomplete block-comment setting and aligned folding marker matching with case-insensitive grammar support.
+- Renamed the sample directory to `examples/`, updated its README link, and added comment and mixed-case folding examples.
+
 ## 0.2.5 - 2026-06-22
 - Removed multilingual links from README.md to avoid broken links in extension marketplaces.
 - Removed docs/readme/README.es.md

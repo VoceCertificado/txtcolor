@@ -1,10 +1,14 @@
-TXT COLOR TEST FILE WITH EXAMPLES
-This file validates syntax highlighting and configuration-style patterns.
+TXT COLOR EXAMPLES
+This file demonstrates syntax highlighting and configuration-style patterns.
 
 Markdown examples:
 # Markdown headings
 ## Markdown subtitle
 ### Smaller Markdown section
+
+# Comment examples:
+# Hash comments and semicolon comments are both highlighted.
+; This is a semicolon comment.
 
 # Headings examples:
 ALL CAPS TEXT EXAMPLE
@@ -83,6 +87,11 @@ Region Database
 Step Deploy
   run build script
   notify team
+---
+
+# Folding markers are case-insensitive:
+sEcTiOn Mixed Case Marker
+  This line should fold under a mixed-case marker.
 ---
 
 # Folding with [section] marker example:

@@ -21,7 +21,7 @@
 - Highlights inline keywords: `TODO`, `FIXME`, `NOTE`, `INFO`, `DEBUG`.
 - Highlights boolean constants: `true`, `false`, `yes`, `no`, `on`, `off` (case-insensitive).
 - Adds basic folding support — see [Folding](#folding) section below.
-- Adds basic auto-closing pairs for brackets, quotes, backticks, angle brackets and guillemets.
+- Adds basic auto-closing pairs for brackets, quotes, backticks and guillemets.
 
 ## Supported file extensions
 
@@ -42,11 +42,11 @@ Section My Section Title
 ---
 ```
 
-`[section]` headers also act as folding start markers. A `---` line closes the fold.
+`[section]` headers also act as folding start markers. `Section`, `Region` and `Step` markers accept any capitalization. A `---` line closes the fold.
 
-## Testing
+## Examples
 
-A sample `.txt` file is available in the `test/` folder.
+The [TXT Color examples file](examples/txt-color-examples.txt) contains sample lines for each highlighting and folding feature. Open it in VS Code to explore the extension's behavior.
 
 ## Screenshots
 

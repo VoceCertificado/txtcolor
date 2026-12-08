@@ -3,19 +3,19 @@
   "name": "TXT Color",
   "patterns": [
     {
-      "comment": "Line comments starting with # or ;",
-      "name": "comment.line.txt",
-      "match": "^\\s*(#|;).*"
-    },
-    {
       "comment": "Markdown-style headings (## heading)",
       "name": "markup.heading.txt",
       "match": "^\\s*(#{2,6})\\s+.*$"
     },
     {
-      "comment": "ALL CAPS headings, excluded when line contains = or : to avoid clashing with key=VALUE patterns",
+      "comment": "ALL CAPS headings without assignment separators",
       "name": "markup.heading.txt",
-      "match": "^\\s*[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9][A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\\s.,:;!?/()_-]{3,}$(?<![=:])"
+      "match": "^\\s*[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9][A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\\s.,;!?/()_-]{3,}$"
+    },
+    {
+      "comment": "Line comments starting with # or ;",
+      "name": "comment.line.txt",
+      "match": "^\\s*(#|;).*"
     },
     {
       "comment": "Uppercase error lines",
