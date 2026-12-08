@@ -2,7 +2,7 @@
   "name": "txt-color",
   "displayName": "TXT Color",
   "description": "A beautiful color highlighting extension for plain text and configuration-style files, compatible with VS Code, Kiro, and other VS Code-based IDEs.",
-  "version": "0.2.5",
+  "version": "0.3.0",
   "publisher": "VoceCertificado",
   "icon": "images/icon.png",
   "license": "MIT",
@@ -13,6 +13,10 @@
   "homepage": "https://github.com/VoceCertificado/txtcolor#readme",
   "bugs": {
     "url": "https://github.com/VoceCertificado/txtcolor/issues"
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package",
+    "test": "node --test"
   },
   "galleryBanner": {
     "color": "#F08C35",
